@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "project-python-ggsheet",
+  "private_key_id": "70ea12c701b23c974db4ba793374458fa1c3958a",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDIDzOqj+YbsbBg\na6gKfbx0LOQBAb2N8RRCrUR5AlXReQVpAPWaL0uN/gWH0ult8/umNI6fPSG69vpU\nAMylcyxrP6GCp2odzO5zuh1GScz0RIoR604HBWtBYSqlQ7nCKyDc8VtNtK4hFH0X\nLAPVhx9IZw4RNzOE+OYr5ygbyDZUV8ZmQ/BSq4iYw3Y+RXyLAtOPN/jtMbC815hX\nJpHPlvHH1RaGkcl5+T3fNiSb+moAV1hMkOJOWHH05mt/EpsyHNiHzMI+Lk70STXA\nKtFMfSS/QzhwJh7JtDgvC5jNcte2osyukPXnoRMg3PsAxSg5gzeBuIEyqhkFnl2y\nZJ7cQuSrAgMBAAECggEAKq6DmVoF/9aTCJ8vRL26nRaOtmBGrqfGaMtKln6XDI/D\nRbm8rF52wh5105p9zsWE5NrFqteCAL98fLuG7a16xo7WyGcrTpxQK0SDxmEsZtjQ\nlC4dgYX4cgRm8sdWNES7SCf+EMABfnE+ltj/IGkplWrXJ3kddrsbcDZq6jJ21Ntc\nDUkdkWpfX/GiCGx+MXZGSoWQx/MaktWEZcStK7t7Dv58Dq84SX+mH6oXlKDy0rY+\ntFx71uOrsHEssKwEamdyqL7QkxUbZtVX2+P5vhqw/Ujj8gQYPlLKaa/r1LgrFXF1\nW3/0nH55O52fI//jmUUk6fQbAwC95uM3Rb6YvZ2IgQKBgQD7yLDCMi9sXzvUbZgC\nQa0pugrraJexjvT/pOSaSGnBwFqQdsi8kGX8WeKCfailIDXSsOQMt5MwQYMMd7Xq\nd4rLMBQkNhJAW4r5oogFmtrFviR4gKk/IXPZ2/vaZY3OIBlfN0IPKVGLQfmDmaH2\nUMWNWn0RiOgrpAaZ2GxJ8mOKiwKBgQDLaMlJZeDCk6qHqyJQ6IsYJlNCOIwJGp9E\n478J3c3Ri3XH1/3yRxA96HxUjBeOPzWsOsLD4Id4et633jn+IfJy/fqUZyP1LztG\nPIuDVZFAD+qLvM6Z9uz5gUSX1baumSB23AWNbDEt0vjNGN1oTZMcT0YvMboASH0a\nlUavuTzyYQKBgDlTCvNby7JHyG5n+UjiPROX+O555LeXTa56k1WREQr8yWHEuZU8\n5wtaR5jgFSprN/XdMj62+Prun3CSPMfCKcZzDtLjwKoIbY7Cc2ebRx3oWZNZ766g\n5ih+zkt9/ZgldMFZ6l9bT+Z9wdo1e0uCPkgdhwYb/ogZEyupu5XmasVbAoGBAKOu\nebNfkOLisuojUyTqS+uuA3eZS06UJq/n2LXWz6WcZLXg4FAS0UYQC+R5KwdjZAxo\n6It45WqU7R3mbKJMrO3N5NOAv9WwITGezOFtfMmhRSsXTuVkZ0NLu2e3KR8Mx6v9\n11X7RwPJ7j4UkS46pnO0cxTNHhDWRB2dG9mR5TJhAoGAMv78D4p+3YeKVRymjTGX\nJEsk2wbd5KLFGudFcfSRdT6h0qDam9S2UlozNi0YJfNq016vDNeltp3IGSY79b81\nWUwTBGlio3SkTFrt3Y0MW+eJUhWT6SsJff9+/jDmB4yKT9BzZXkchpkyPqvDyTku\nwKnnsbzOgzpLGHcBUlS90bw=\n-----END PRIVATE KEY-----\n",
+  "client_email": "projectpython113@project-python-ggsheet.iam.gserviceaccount.com",
+  "client_id": "111777955673153606450",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/projectpython113%40project-python-ggsheet.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}
